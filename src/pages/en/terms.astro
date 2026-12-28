@@ -81,7 +81,11 @@ const actualizado = '24 September 2026'
             and, if you subscribe, your email address. The details are in the
             <a href={url('/privacy', 'en')}>privacy policy</a>.
           </li>
-          <li>If you'd rather nothing leaves, turn polishing off in Settings.</li>
+          <li>
+            If you'd rather no text leaves, set “Use AI” to “Never (paste raw)” in Settings. Turning
+            off polishing alone isn't enough: a dictation that starts with “echo, …” is still sent,
+            along with any text you have selected, so that the AI can write what you ask for.
+          </li>
         </ul>
 
         <h2>4. The 14-day trial</h2>
@@ -107,9 +111,9 @@ const actualizado = '24 September 2026'
           </li>
           <li>
             <strong>You can switch options at any time</strong> —monthly to yearly or the other way
-            round— from Settings › Licence, which takes you to the Stripe portal. The change is
-            applied pro rata: the part of the period you have already paid for and not used is
-            deducted from the new price.
+            round— from “License…” in echo's menu: “Manage subscription” takes you to the Stripe
+            portal. The change is applied pro rata: the part of the period you have already paid for
+            and not used is deducted from the new price.
           </li>
           <li>
             <strong>You can cancel at any time</strong>, without giving a reason, from the same
@@ -150,7 +154,7 @@ const actualizado = '24 September 2026'
         <h2>7. Referral programme</h2>
         <p>
           If you have an active echo subscription taken out through Stripe, you can invite other
-          people with your own code, created from Settings › Invite a friend.
+          people with your own code, created in “License…” in echo's menu, under “Invite a friend”.
         </p>
         <ul>
           <li>
@@ -216,8 +220,11 @@ const actualizado = '24 September 2026'
         <h2>9. Third-party software and trademarks</h2>
         <p>
           echo incorporates <strong>FluidAudio</strong>, licensed under Apache 2.0, and uses
-          NVIDIA's <strong>Parakeet TDT 0.6b v3</strong> recognition model, licensed under
-          CC-BY-4.0. The text of both licences is in Settings › About › Licences.
+          Moondream's <strong>Parakeet Ultra</strong> recognition model, a post-training of
+          NVIDIA's Parakeet TDT 0.6b v3, both licensed under CC-BY-4.0. If you choose the Cohere
+          engine, it uses <strong>Cohere Transcribe 2 Nano</strong> instead, licensed under Apache
+          2.0. To read the licences, open “About echo” in echo's menu and click “View full
+          licences”.
         </p>
         <p>
           The Claude Code and Codex command-line applications belong to Anthropic and OpenAI
@@ -273,8 +280,9 @@ const actualizado = '24 September 2026'
           </li>
           <li>
             echo <strong>is not suitable for information covered by professional secrecy if you use
-            polishing</strong>, because the text goes out to Anthropic or OpenAI. For those cases,
-            turn polishing off.
+            AI</strong>, whether polishing or a dictation that starts with “echo, …”, because the
+            text goes out to Anthropic or OpenAI. For those cases, set “Use AI” to “Never (paste
+            raw)” in Settings.
           </li>
         </ul>
 
