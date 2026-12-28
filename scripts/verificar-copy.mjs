@@ -376,14 +376,14 @@ const COMPARATIVA_EN = [
 
 // --- MAK-85 · rótulos de sección, uno por idioma.
 const ROTULOS_H2_ES = [
-  'vídeo: echo en mail, slack y notion (35 s)',
+  'vídeo: echo en mail, slack y notion (43 s)',
   'se pega donde ya escribes',
   'qué pasa cuando sueltas la tecla',
   'qué sale de tu mac y qué no',
   'preguntas',
 ]
 const ROTULOS_H2_EN = [
-  'video: echo in mail, slack and notion (37 s)',
+  'video: echo in mail, slack and notion (45 s)',
   'pastes wherever you already write',
   'what happens when you let go of the key',
   'what leaves your mac, and what doesn’t',

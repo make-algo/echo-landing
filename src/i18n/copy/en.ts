@@ -193,7 +193,7 @@ export const en: Copy = {
   },
 
   video: {
-    titulo: 'Video: echo in Mail, Slack and Notion (37 s)',
+    titulo: 'Video: echo in Mail, Slack and Notion (45 s)',
     reproducir: 'Play the video, with sound',
     descripcion:
       'echo video: an email is dictated in Mail with filler words and a correction, and it appears written clean; then a Slack message, a list in Notion and an email that echo writes from an instruction.',

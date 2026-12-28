@@ -196,7 +196,7 @@ export const es: Copy = {
   },
 
   video: {
-    titulo: 'Vídeo: echo en Mail, Slack y Notion (35 s)',
+    titulo: 'Vídeo: echo en Mail, Slack y Notion (43 s)',
     reproducir: 'Reproducir el vídeo, con sonido',
     descripcion:
       'Vídeo de echo: se dicta un correo en Mail con muletillas y una corrección, y aparece escrito limpio; después, un mensaje en Slack, una lista en Notion y un correo que echo redacta a partir de una instrucción.',
