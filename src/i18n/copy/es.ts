@@ -45,11 +45,10 @@ export const es: Copy = {
 
   apertura: {
     titular: [
-      'Habla y aparece escrito.',
-      'Sin muletillas, sin dictar la puntuación',
-      'y sin cambiar de idioma.',
+      'Habla y aparece escrito sin muletillas,',
+      'aunque mezcles español e inglés.',
     ],
-    tagline: 'Dictado para Mac. Hablas, y aparece escrito limpio donde estabas.',
+    tagline: 'Dictado para Mac. Mantén una tecla, habla y suelta: el texto se pega donde estabas.',
     cta: 'Descargar echo',
     requisito: {
       aviso: [
@@ -71,9 +70,9 @@ export const es: Copy = {
       { icono: 'linear', etiqueta: 'Gestión de producto' },
     ],
     cuerpo: [
-      { texto: 'Y con tu tono en cada una: en Ajustes le dices «en Slack, informal» o «escribe ', enfasis: false },
+      { texto: 'En Ajustes le dices a la IA cómo escribir en cada app: «en Slack, minúsculas y sin punto final» o «en Linear, en inglés». Los nombres que suelen salir mal, como ', enfasis: false },
       { texto: 'make-algo', enfasis: true },
-      { texto: ' así», y lo aplica cada vez.', enfasis: false },
+      { texto: ', los apuntas en el vocabulario.', enfasis: false },
     ],
   },
 
@@ -82,7 +81,7 @@ export const es: Copy = {
       { modo: 'Tecleando', ppm: '~40 palabras por minuto' },
       { modo: 'Hablando', ppm: '~150 palabras por minuto' },
     ],
-    fuente: 'Medias de referencia: habla conversacional frente a tecleo de un adulto sin formación.',
+    fuente: 'Medias de referencia: habla conversacional frente a tecleo de un adulto sin formación en mecanografía.',
   },
 
   pasos: {
@@ -98,20 +97,20 @@ export const es: Copy = {
       {
         titulo: 'Se pule con tu suscripción.',
         partes: [
-          { dato: false, texto: 'Claude o ChatGPT, con tu sesión: ' },
-          { dato: true, texto: '1,5 a 2,5 segundos,' },
-          { dato: false, texto: ' y solo cuando el texto lo necesita.' },
+          { dato: false, texto: 'Con Claude, de ' },
+          { dato: true, texto: '1,5 a 2,5 segundos' },
+          { dato: false, texto: '; con ChatGPT, de 3 a 5. Si prefieres, solo cuando haya muletillas.' },
         ],
       },
       {
         titulo: 'Se pega donde estabas.',
-        partes: [{ dato: false, texto: 'En la app activa, con el formato que le toca.' }],
+        partes: [{ dato: false, texto: 'En la app activa. Lo que tuvieras copiado vuelve al portapapeles.' }],
       },
     ],
   },
 
   comparativa: {
-    titulo: 'El dictado del Mac transcribe. echo escribe.',
+    titulo: 'En qué se diferencia echo del dictado del Mac',
     entradilla: 'El dictado de macOS es bueno y gratis. Estas cuatro cosas no las hace.',
     columnas: { criterio: 'Criterio', macos: 'Dictado de macOS', echo: 'echo' },
     filas: [
@@ -121,20 +120,25 @@ export const es: Copy = {
         echo: 'Las quita',
       },
       {
-        criterio: 'Puntuación',
-        macos: 'La dictas tú, palabra por palabra',
-        echo: 'La pone sola',
+        /**
+         * Sustituye a «Puntuación · La dictas tú, palabra por palabra» (28-12-2026):
+         * el dictado de macOS ya puntúa solo, también en español de España
+         * (apple.com/macos/feature-availability, «Dictation: Auto-Punctuation»).
+         */
+        criterio: 'Rectificaciones',
+        macos: 'Escribe «el martes, no, el jueves»',
+        echo: 'Escribe «el jueves»',
       },
       {
         criterio: 'Idiomas mezclados',
-        macos: 'Un idioma fijo por sesión',
-        echo: 'Detecta y mezcla, 25 idiomas',
+        macos: 'Un idioma cada vez',
+        echo: '25 idiomas, también mezclados',
         nota: '«deploy del backend en GitHub», no «depploy del Back and and Get Have».',
       },
       {
         criterio: 'Formato según la app',
         macos: 'No lo cambia',
-        echo: 'Correo, chat o terminal, distinto',
+        echo: 'Correo con párrafos, chat breve',
       },
     ],
     cierre: {
@@ -146,7 +150,7 @@ export const es: Copy = {
   privacidad: {
     rotulo: 'Qué sale de tu Mac y qué no',
     principal:
-      'Tu voz no sale nunca de tu Mac. Si activas el pulido, sale el texto —no el audio— hacia tu propia cuenta de Claude o ChatGPT. Sin pulido, no sale nada. No tenemos servidores ni guardamos lo que dictas.',
+      'Tu voz no sale nunca de tu Mac. Si usas el pulido, el texto va a tu propia cuenta de Claude o ChatGPT. Si en Ajustes pones «Usar la IA» en «Nunca», el texto tampoco sale. Lo que dictas no pasa por nuestros servidores y no lo guardamos.',
   },
 
   contacto: {
@@ -161,11 +165,11 @@ export const es: Copy = {
     lista: [
       {
         p: '¿Cuánto cuesta?',
-        r: '14 días de prueba completa, sin tarjeta. Después eliges: 12 € al año o 3 € al mes, IVA incluido, para hasta tres Macs. Se paga desde la propia app, puedes cambiar de modalidad cuando quieras y se cancela cuando quieras.',
+        r: 'La prueba dura 14 días, completa y sin tarjeta. Después son 12 € al año o 3 € al mes, IVA incluido, para hasta tres Macs. Te suscribes desde «Licencia…», en el menú de echo; ahí también cambias de plan o cancelas.',
       },
       {
         p: '¿Necesito pagar Claude?',
-        r: 'Vale Claude Pro o Max, y también ChatGPT Plus: lo que ya pagas hace una cosa más. Sin ninguna de las dos, echo sigue funcionando con el pulido desactivado: transcripción local y puntuación por voz.',
+        r: 'Para dictar, no. Para el pulido vale la suscripción que ya tengas: Claude Pro o Max, o ChatGPT Plus. Sin ninguna, echo transcribe en tu Mac y pega el texto tal cual, y al dictar puedes seguir diciendo «punto y aparte» o «nueva línea».',
       },
       {
         p: '¿Y si falla Claude o no tengo conexión?',
@@ -192,7 +196,7 @@ export const es: Copy = {
   },
 
   video: {
-    titulo: 'Míralo en 30 segundos',
+    titulo: 'Vídeo: echo en Mail, Slack y Notion (43 s)',
     reproducir: 'Reproducir el vídeo, con sonido',
     descripcion:
       'Vídeo de echo: se dicta un correo en Mail con muletillas y una corrección, y aparece escrito limpio; después, un mensaje en Slack, una lista en Notion y un correo que echo redacta a partir de una instrucción.',
@@ -217,20 +221,20 @@ export const es: Copy = {
   correccion: {
     capaSucia: 'dictado en bruto · sin editar',
     capaLimpia: 'pegado en tu app · ya editado',
-    insercion: 'sin dictar la puntuación',
+    insercion: 'e',
   },
 
   heroSucio: {
     segmentos: [
       { texto: 'eh…', tachado: true },
       { texto: ' hablas y aparece escrito', tachado: false },
-      { texto: ', o sea', tachado: true },
-      { texto: ', sin muletillas, ', tachado: false },
-      { texto: 'sin ir diciendo coma, punto,', tachado: true },
-      { insercion: true },
-      { texto: ' ', tachado: false },
+      { texto: ', o sea,', tachado: true },
+      { texto: ' sin muletillas, ', tachado: false },
       { texto: 'y eh,', tachado: true },
-      { texto: ' sin cambiar de idioma', tachado: false },
+      { texto: ' aunque mezcles español ', tachado: false },
+      { texto: 'y francés, no, perdona,', tachado: true },
+      { insercion: true },
+      { texto: ' inglés', tachado: false },
     ],
   },
 }

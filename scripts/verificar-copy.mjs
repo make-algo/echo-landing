@@ -101,8 +101,8 @@ function accesible(html) {
  * tener las frases sueltas por el documento y en otro orden y seguir pasándola.
  */
 const ORDEN_ES = [
-  ['titular', 'Habla y aparece escrito. Sin muletillas, sin dictar la puntuación y sin cambiar de idioma.'],
-  ['tagline · MAK-230', 'Dictado para Mac. Hablas, y aparece escrito limpio donde estabas.'],
+  ['titular', 'Habla y aparece escrito sin muletillas, aunque mezcles español e inglés.'],
+  ['tagline · MAK-230', 'Dictado para Mac. Mantén una tecla, habla y suelta: el texto se pega donde estabas.'],
   // El espacio antes de la coma es el hueco que deja `visible()` al quitar el
   // `</strong>` que cierra «14 días gratis» — no hay hueco real en el HTML.
   ['condiciones bajo el CTA · MAK-244', '14 días gratis , luego 12 € al año o 3 € al mes. Mac con Apple Silicon y macOS 14 o posterior.'],
@@ -117,8 +117,8 @@ const ORDEN_ES = [
 // --- MAK-274 (revisión): equivalente en inglés, sobre el copy aprobado de
 //     docs/product/landing-copy-en.md (repo privado `echo`, MAK-272).
 const ORDEN_EN = [
-  ['titular', 'Talk, and it’s written. No filler words, no dictating punctuation, no switching languages.'],
-  ['tagline · MAK-230', 'Dictation for Mac. You talk, and clean text appears right where you were.'],
+  ['titular', 'Talk, and it’s written without the ums, even when you mix English and Spanish.'],
+  ['tagline · MAK-230', 'Dictation for Mac. Hold a key, talk, let go: the text is pasted right where you were.'],
   ['condiciones bajo el CTA · MAK-244', '14 days free , then €12 a year or €3 a month. Mac with Apple Silicon and macOS 14 or later.'],
   ['comparación de velocidad · Typing', 'Typing ~40 words per minute'],
   ['comparación de velocidad · Talking', 'Talking ~150 words per minute'],
@@ -134,9 +134,9 @@ const ORDEN_EN = [
 const INNEGOCIABLES_ES = [
   [
     'CA-INT-1 · párrafo de privacidad',
-    `Tu voz no sale nunca de tu Mac. Si activas el pulido, sale el texto —no el audio— hacia tu
-     propia cuenta de Claude o ChatGPT. Sin pulido, no sale nada. No tenemos servidores ni
-     guardamos lo que dictas.`,
+    `Tu voz no sale nunca de tu Mac. Si usas el pulido, el texto va a tu propia cuenta de Claude o
+     ChatGPT. Si en Ajustes pones «Usar la IA» en «Nunca», el texto tampoco sale. Lo que dictas no
+     pasa por nuestros servidores y no lo guardamos.`,
   ],
   [
     'CA-INT-2 · cierre de la comparativa',
@@ -149,11 +149,11 @@ const INNEGOCIABLES_ES = [
   ],
   [
     'titular · literal y entero',
-    `Habla y aparece escrito. Sin muletillas, sin dictar la puntuación y sin cambiar de idioma.`,
+    `Habla y aparece escrito sin muletillas, aunque mezcles español e inglés.`,
   ],
   [
     'MAK-230 · tagline debajo del bloque limpio',
-    `Dictado para Mac. Hablas, y aparece escrito limpio donde estabas.`,
+    `Dictado para Mac. Mantén una tecla, habla y suelta: el texto se pega donde estabas.`,
   ],
   [
     'entradilla de la comparativa · anuncia cuatro',
@@ -165,8 +165,9 @@ const INNEGOCIABLES_ES = [
   ],
   [
     'CA-CAR-5 · cuerpo de «Se pega donde ya escribes»',
-    `Y con tu tono en cada una: en Ajustes le dices «en Slack, informal» o «escribe make-algo así», y
-     lo aplica cada vez.`,
+    `En Ajustes le dices a la IA cómo escribir en cada app: «en Slack, minúsculas y sin punto final» o
+     «en Linear, en inglés». Los nombres que suelen salir mal, como make-algo , los apuntas en el
+     vocabulario.`,
   ],
   [
     'MAK-230 · comparación de velocidad, fila «Tecleando»',
@@ -178,7 +179,7 @@ const INNEGOCIABLES_ES = [
   ],
   [
     'MAK-244 · fuente de la comparación de velocidad',
-    `Medias de referencia: habla conversacional frente a tecleo de un adulto sin formación.`,
+    `Medias de referencia: habla conversacional frente a tecleo de un adulto sin formación en mecanografía.`,
   ],
   [
     // Mismo hueco artificial de `visible()` explicado junto a `ORDEN` arriba.
@@ -191,11 +192,11 @@ const INNEGOCIABLES_ES = [
   ],
   [
     'MAK-247 · paso 2 «Se pule con tu suscripción»',
-    `Claude o ChatGPT, con tu sesión: 1,5 a 2,5 segundos, y solo cuando el texto lo necesita.`,
+    `Con Claude, de 1,5 a 2,5 segundos ; con ChatGPT, de 3 a 5. Si prefieres, solo cuando haya muletillas.`,
   ],
   [
     'MAK-247 · paso 3 «Se pega donde estabas»',
-    `En la app activa, con el formato que le toca.`,
+    `En la app activa. Lo que tuvieras copiado vuelve al portapapeles.`,
   ],
 ]
 
@@ -207,13 +208,13 @@ const INNEGOCIABLES_ES = [
 const INNEGOCIABLES_EN = [
   [
     'MAK-245 · ejemplo de idiomas mezclados, sin marcador en español',
-    `«the demo with Iñaki is on jueves», not «the demo with Vineke is on Juebes».`,
+    `“the demo with Iñaki is on jueves”, not “the demo with Vineke is on Juebes”.`,
   ],
   [
     'CA-INT-1 · párrafo de privacidad',
-    `Your voice never leaves your Mac. If you turn on polishing, the text —never the audio— goes to
-     your own Claude or ChatGPT account. With polishing off, nothing leaves. What you dictate never
-     goes through our servers, and we don’t keep it.`,
+    `Your voice never leaves your Mac. If you use polishing, the text goes to your own Claude or
+     ChatGPT account. Set “Use AI” to “Never” in Settings and the text doesn’t leave either. What you
+     dictate never goes through our servers, and we don’t keep it.`,
   ],
   [
     'CA-INT-2 · cierre de la comparativa',
@@ -226,11 +227,11 @@ const INNEGOCIABLES_EN = [
   ],
   [
     'titular · literal y entero',
-    `Talk, and it’s written. No filler words, no dictating punctuation, no switching languages.`,
+    `Talk, and it’s written without the ums, even when you mix English and Spanish.`,
   ],
   [
     'MAK-230 · tagline debajo del bloque limpio',
-    `Dictation for Mac. You talk, and clean text appears right where you were.`,
+    `Dictation for Mac. Hold a key, talk, let go: the text is pasted right where you were.`,
   ],
   [
     'entradilla de la comparativa · anuncia cuatro',
@@ -238,8 +239,9 @@ const INNEGOCIABLES_EN = [
   ],
   [
     'CA-CAR-5 · cuerpo de «Se pega donde ya escribes»',
-    `And in your tone for each one: in Settings you tell it “casual in Slack” or “spell make-algo
-     like this”, and it does it every time.`,
+    `In Settings you tell the AI how to write in each app: “in Slack, lowercase and no final period”
+     or “in Gmail, sign with my name”. Names that tend to come out wrong, like make-algo , go in the
+     vocabulary.`,
   ],
   [
     'MAK-230 · comparación de velocidad, fila «Typing»',
@@ -263,11 +265,11 @@ const INNEGOCIABLES_EN = [
   ],
   [
     'MAK-247 · paso 2 «Se pule con tu suscripción»',
-    `Claude or ChatGPT, signed in as you: 1.5 to 2.5 seconds, and only when the text needs it.`,
+    `With Claude, 1.5 to 2.5 seconds ; with ChatGPT, 3 to 5. If you prefer, only when there are filler words.`,
   ],
   [
     'MAK-247 · paso 3 «Se pega donde estabas»',
-    `Into the active app, formatted the way that app needs.`,
+    `Into the active app. Whatever you had copied goes back to the clipboard.`,
   ],
 ]
 
@@ -361,27 +363,27 @@ const PROHIBIDAS_EN = [
 //     anuncia «las cuatro cosas que no hace».
 const COMPARATIVA_ES = [
   ['Muletillas y repeticiones', 'Las transcribe tal cual', 'Las quita'],
-  ['Puntuación', 'La dictas tú, palabra por palabra', 'La pone sola'],
-  ['Idiomas mezclados', 'Un idioma fijo por sesión', 'Detecta y mezcla, 25 idiomas'],
-  ['Formato según la app', 'No lo cambia', 'Correo, chat o terminal, distinto'],
+  ['Rectificaciones', 'Escribe «el martes, no, el jueves»', 'Escribe «el jueves»'],
+  ['Idiomas mezclados', 'Un idioma cada vez', '25 idiomas, también mezclados'],
+  ['Formato según la app', 'No lo cambia', 'Correo con párrafos, chat breve'],
 ]
 const COMPARATIVA_EN = [
   ['Filler words and repetitions', 'Types them as they come', 'Takes them out'],
-  ['Punctuation', 'You dictate it, mark by mark', 'Adds it for you'],
-  ['Mixed languages', 'One fixed language per session', 'Detects and mixes 25 languages'],
-  ['Formatting for each app', 'Always the same', 'Email, chat or terminal, each its own way'],
+  ['Changing your mind', 'Types “Tuesday, no, Thursday”', 'Types “Thursday”'],
+  ['Mixed languages', 'One language at a time', '25 languages, even in one sentence'],
+  ['Formatting for each app', 'Always the same', 'Paragraphs in email, short in chat'],
 ]
 
 // --- MAK-85 · rótulos de sección, uno por idioma.
 const ROTULOS_H2_ES = [
-  'míralo en 30 segundos',
+  'vídeo: echo en mail, slack y notion (43 s)',
   'se pega donde ya escribes',
   'qué pasa cuando sueltas la tecla',
   'qué sale de tu mac y qué no',
   'preguntas',
 ]
 const ROTULOS_H2_EN = [
-  'see it in 30 seconds',
+  'video: echo in mail, slack and notion (45 s)',
   'pastes wherever you already write',
   'what happens when you let go of the key',
   'what leaves your mac, and what doesn’t',
@@ -664,7 +666,7 @@ else console.log('ok  precio · «12 € al año» va junto al CTA del hero')
     fallos.push('MAK-230: la comparación de velocidad ya no vive dentro del hero')
   else {
     const entreFilaYFuente = visible(portada.slice(desdeHablando, desdeHablando + 600))
-    if (!entreFilaYFuente.includes('Medias de referencia: habla conversacional frente a tecleo de un adulto sin formación.'))
+    if (!entreFilaYFuente.includes('Medias de referencia: habla conversacional frente a tecleo de un adulto sin formación en mecanografía.'))
       fallos.push('MAK-244: la fuente de la comparación de velocidad se separó de la cifra')
     else console.log('ok  MAK-230/MAK-244 · comparación de velocidad en el hero, cifra y fuente juntas')
   }

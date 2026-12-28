@@ -43,11 +43,10 @@ export const en: Copy = {
 
   apertura: {
     titular: [
-      'Talk, and it’s written.',
-      'No filler words, no dictating punctuation,',
-      'no switching languages.',
+      'Talk, and it’s written without the ums,',
+      'even when you mix English and Spanish.',
     ],
-    tagline: 'Dictation for Mac. You talk, and clean text appears right where you were.',
+    tagline: 'Dictation for Mac. Hold a key, talk, let go: the text is pasted right where you were.',
     cta: 'Download echo',
     requisito: {
       aviso: [
@@ -69,9 +68,9 @@ export const en: Copy = {
       { icono: 'linear', etiqueta: 'Product management' },
     ],
     cuerpo: [
-      { texto: 'And in your tone for each one: in Settings you tell it “casual in Slack” or “spell ', enfasis: false },
+      { texto: 'In Settings you tell the AI how to write in each app: “in Slack, lowercase and no final period” or “in Gmail, sign with my name”. Names that tend to come out wrong, like ', enfasis: false },
       { texto: 'make-algo', enfasis: true },
-      { texto: ' like this”, and it does it every time.', enfasis: false },
+      { texto: ', go in the vocabulary.', enfasis: false },
     ],
   },
 
@@ -96,20 +95,20 @@ export const en: Copy = {
       {
         titulo: 'Polished with your subscription.',
         partes: [
-          { dato: false, texto: 'Claude or ChatGPT, signed in as you: ' },
-          { dato: true, texto: '1.5 to 2.5 seconds,' },
-          { dato: false, texto: ' and only when the text needs it.' },
+          { dato: false, texto: 'With Claude, ' },
+          { dato: true, texto: '1.5 to 2.5 seconds' },
+          { dato: false, texto: '; with ChatGPT, 3 to 5. If you prefer, only when there are filler words.' },
         ],
       },
       {
         titulo: 'Pasted where you were.',
-        partes: [{ dato: false, texto: 'Into the active app, formatted the way that app needs.' }],
+        partes: [{ dato: false, texto: 'Into the active app. Whatever you had copied goes back to the clipboard.' }],
       },
     ],
   },
 
   comparativa: {
-    titulo: 'Mac dictation transcribes. echo writes.',
+    titulo: 'How echo differs from Mac dictation',
     entradilla: 'macOS dictation is good, and it’s free. It doesn’t do these four things.',
     columnas: { criterio: 'What', macos: 'macOS Dictation', echo: 'echo' },
     filas: [
@@ -119,14 +118,15 @@ export const en: Copy = {
         echo: 'Takes them out',
       },
       {
-        criterio: 'Punctuation',
-        macos: 'You dictate it, mark by mark',
-        echo: 'Adds it for you',
+        /** Sustituye a «Punctuation»: el dictado de macOS ya puntúa solo (ver `es.ts`). */
+        criterio: 'Changing your mind',
+        macos: 'Types “Tuesday, no, Thursday”',
+        echo: 'Types “Thursday”',
       },
       {
         criterio: 'Mixed languages',
-        macos: 'One fixed language per session',
-        echo: 'Detects and mixes 25 languages',
+        macos: 'One language at a time',
+        echo: '25 languages, even in one sentence',
         /**
          * Resultado real del reconocedor de Apple en en-US (25-09-2026), por el
          * mismo método con el que se obtuvo el ejemplo español («depploy del
@@ -135,12 +135,12 @@ export const en: Copy = {
          * una persona dictando en macOS; si alguien lo dicta de verdad y sale
          * otra cosa, se cambia por eso.
          */
-        nota: '«the demo with Iñaki is on jueves», not «the demo with Vineke is on Juebes».',
+        nota: '“the demo with Iñaki is on jueves”, not “the demo with Vineke is on Juebes”.',
       },
       {
         criterio: 'Formatting for each app',
         macos: 'Always the same',
-        echo: 'Email, chat or terminal, each its own way',
+        echo: 'Paragraphs in email, short in chat',
       },
     ],
     cierre: {
@@ -152,7 +152,7 @@ export const en: Copy = {
   privacidad: {
     rotulo: 'What leaves your Mac, and what doesn’t',
     principal:
-      'Your voice never leaves your Mac. If you turn on polishing, the text —never the audio— goes to your own Claude or ChatGPT account. With polishing off, nothing leaves. What you dictate never goes through our servers, and we don’t keep it.',
+      'Your voice never leaves your Mac. If you use polishing, the text goes to your own Claude or ChatGPT account. Set “Use AI” to “Never” in Settings and the text doesn’t leave either. What you dictate never goes through our servers, and we don’t keep it.',
   },
 
   contacto: {
@@ -167,15 +167,15 @@ export const en: Copy = {
     lista: [
       {
         p: 'How much does it cost?',
-        r: 'A 14-day full trial, no card needed. Then you choose: €12 a year or €3 a month, VAT included, for up to three Macs. You pay from inside the app, and you can switch plans or cancel whenever you like.',
+        r: 'The trial is the full app for 14 days, no card needed. After that it’s €12 a year or €3 a month, VAT included, for up to three Macs. You subscribe from “License…” in echo’s menu, and that’s also where you switch plans or cancel.',
       },
       {
         p: 'Do I need to pay for Claude?',
-        r: 'Claude Pro or Max works, and so does ChatGPT Plus: something you already pay for does one more thing. Without either, echo still works with polishing off: local transcription, and you say the punctuation out loud.',
+        r: 'Not to dictate. For polishing, echo uses the subscription you already have: Claude Pro or Max, or ChatGPT Plus. Without one, echo transcribes on your Mac and pastes the text as it comes, and you can still say “new paragraph” or “new line” as you dictate.',
       },
       {
         p: 'What if Claude fails or I’m offline?',
-        r: 'The raw transcript gets pasted and the menu tells you why. You never lose what you dictated.',
+        r: 'The raw transcript gets pasted and the menu tells you why. You don’t lose what you dictated.',
       },
       {
         p: 'Can I dictate without the whole office hearing me?',
@@ -193,7 +193,7 @@ export const en: Copy = {
   },
 
   video: {
-    titulo: 'See it in 30 seconds',
+    titulo: 'Video: echo in Mail, Slack and Notion (45 s)',
     reproducir: 'Play the video, with sound',
     descripcion:
       'echo video: an email is dictated in Mail with filler words and a correction, and it appears written clean; then a Slack message, a list in Notion and an email that echo writes from an instruction.',
@@ -218,20 +218,20 @@ export const en: Copy = {
   correccion: {
     capaSucia: 'raw dictation · unedited',
     capaLimpia: 'pasted into your app · already edited',
-    insercion: 'no dictating punctuation',
+    insercion: 'and',
   },
 
   heroSucio: {
     segmentos: [
       { texto: 'um…', tachado: true },
       { texto: ' you talk and it’s written', tachado: false },
-      { texto: ', like', tachado: true },
-      { texto: ', no filler words, ', tachado: false },
-      { texto: 'saying comma, period,', tachado: true },
-      { insercion: true },
-      { texto: ' ', tachado: false },
+      { texto: ', like,', tachado: true },
+      { texto: ' without the ums, ', tachado: false },
       { texto: 'and uh,', tachado: true },
-      { texto: ' no switching languages', tachado: false },
+      { texto: ' even when you mix English ', tachado: false },
+      { texto: 'with French, no, sorry,', tachado: true },
+      { insercion: true },
+      { texto: ' Spanish', tachado: false },
     ],
   },
 }
