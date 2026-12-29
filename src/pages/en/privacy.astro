@@ -68,9 +68,11 @@ const actualizado = '29 December 2026'
         <h2>If you subscribe to echo</h2>
         <p>
           <strong>What we collect.</strong> Your email address, the licence key we issue to you, an
-          identifier of each Mac where you activate it, the activation dates and the record that
-          you accepted the terms when purchasing. <strong>We never see or store your card
-          details</strong>: Stripe processes the payment from start to finish.
+          identifier of each Mac where you activate it, the activation dates, the last day echo
+          checked the licence on each Mac and the record that you accepted the terms when
+          purchasing. If you reach the checkout from a campaign link, also the name of that
+          campaign. <strong>We never see or store your card details</strong>: Stripe processes the
+          payment from start to finish.
         </p>
         <p>
           The Mac identifier is a cryptographic digest of its internal serial number: it doesn't
@@ -80,12 +82,15 @@ const actualizado = '29 December 2026'
         <p>
           <strong>What for.</strong> To issue your licence, so that echo can check it is still
           valid, to limit each key to the number of Macs you subscribed for, to help you if there is
-          a problem, and to meet our accounting and tax obligations.
+          a problem, and to meet our accounting and tax obligations. We use the last check day and
+          the campaign to know how many Macs are still using echo and where purchases come from.
         </p>
         <p>
           <strong>Legal basis.</strong> The performance of our contract with you (Art. 6(1)(b)
           GDPR). The record of your acceptance of the terms and the invoicing also rest on
-          compliance with legal obligations (Art. 6(1)(c) GDPR).
+          compliance with legal obligations (Art. 6(1)(c) GDPR). Counting how many Macs are still
+          using echo and where purchases come from is based on our legitimate interest in knowing
+          whether the product works (Art. 6(1)(f) GDPR).
         </p>
         <p>
           <strong>How long we keep it.</strong> For as long as you have the subscription and,
@@ -96,10 +101,19 @@ const actualizado = '29 December 2026'
           the Spanish Data Protection Act (LOPDGDD) allows.
         </p>
         <p>
-          <strong>If you only try echo and don't buy.</strong> We keep only that Mac's identifier
-          and the date the trial started, so that the 14 days can't be restarted by reinstalling.
-          Basis: our legitimate interest in the free trial working as advertised (Art. 6(1)(f)
-          GDPR); the data doesn't identify you on its own and isn't used for anything else.
+          <strong>If you only try echo and don't buy.</strong> We keep that Mac's identifier and the
+          date the trial started, so that the 14 days can't be restarted by reinstalling, and the
+          last day echo checked the trial, to know how many Macs are still using it. Basis: our
+          legitimate interest in the free trial working as advertised and in knowing whether echo is
+          used (Art. 6(1)(f) GDPR); this data doesn't identify you on its own and isn't used for
+          anything else.
+        </p>
+        <p>
+          <strong>What remains of each check.</strong> echo checks your licence or your trial with
+          our server when it starts and every six hours while it is open. We store the day, never
+          the time, and each check replaces the previous one: there is no history of the days you
+          use echo. This doesn't depend on the usage metrics we explain below; it also happens if
+          you decline them.
         </p>
         <p>
           <strong>If you use the referral programme.</strong> When someone subscribes with your
@@ -132,6 +146,13 @@ const actualizado = '29 December 2026'
           so that the AI can write what you ask for.
         </p>
         <p>
+          <strong>Along with the text, the AI receives the name of the app you're writing in, your
+          vocabulary and your instructions.</strong> It uses them to format the text and spell names
+          correctly. If you're in a browser, it also receives the website's name or its domain, but
+          never the full address or the page title. The instructions are the ones you've written in
+          Settings: the general ones and the ones for that app. None of this goes through us.
+        </p>
+        <p>
           <strong>echo checks for new versions.</strong> To do so it requests, every few hours, a
           file hosted on this same website, which gives our hosting provider your IP address and the
           version you have installed. That information doesn't reach us, and you can turn off the
@@ -147,16 +168,18 @@ const actualizado = '29 December 2026'
         <h2>App usage metrics (only if you say yes)</h2>
         <p>
           <strong>We ask you when you set up echo, with two buttons and nothing pre-selected.</strong>
-          If you say no, or don't answer, no identifier is created and nothing is sent: you don't
-          appear in any record of ours. You can change your mind at any time in Settings › Show
-          advanced settings › Send usage metrics.
+          If you say no, or don't answer, no identifier is created and no metrics are sent. You can
+          change your mind at any time in Settings › Show advanced settings › Send usage metrics.
         </p>
         <p>
           <strong>What we count if you accept.</strong> Which setup steps you have completed and
-          where you stopped, whether you reached your first dictation, and <strong>how many</strong>
-          dictations, polishes and errors you make per day. Also the echo version, the macOS
-          version, which recognition engine you use and which account you polish with. It is sent
-          once at launch and once an hour, in a batch.
+          where you stopped, whether you reached your first dictation and how long it took from the
+          first time you opened echo (in ranges, such as “5 to 15 minutes”), whether you reached
+          five dictations in the first 24 hours, and <strong>how many</strong> dictations, polishes
+          and errors you make per day. Whether you open the checkout and with which plan, and
+          whether you open the section for inviting a friend or copy your link, but not who you send
+          it to. Also the echo version, the macOS version, which recognition engine you use and
+          which account you polish with. It is sent once at launch and once an hour, in a batch.
         </p>
         <p>
           <strong>What we never count.</strong> What you dictate, the audio, which app you paste

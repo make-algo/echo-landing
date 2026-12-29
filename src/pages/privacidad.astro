@@ -71,9 +71,11 @@ const actualizado = '29 de diciembre de 2026'
         <h2>Si te suscribes a echo</h2>
         <p>
           <strong>Qué recogemos.</strong> Tu dirección de correo, la clave de licencia que te
-          emitimos, un identificador de cada Mac donde la actives, las fechas de activación y la
-          constancia de que aceptaste las condiciones al comprar. <strong>Los datos de tu tarjeta
-          no los vemos ni los guardamos</strong>: el pago lo procesa Stripe de principio a fin.
+          emitimos, un identificador de cada Mac donde la actives, las fechas de activación, el
+          último día en que echo comprobó la licencia en cada Mac y la constancia de que aceptaste
+          las condiciones al comprar. Si llegas a la compra desde un enlace de una campaña, también
+          el nombre de esa campaña. <strong>Los datos de tu tarjeta no los vemos ni los
+          guardamos</strong>: el pago lo procesa Stripe de principio a fin.
         </p>
         <p>
           El identificador del Mac es un resumen criptográfico de su número de serie interno: no
@@ -83,12 +85,16 @@ const actualizado = '29 de diciembre de 2026'
         <p>
           <strong>Para qué.</strong> Para emitirte la licencia, para que echo pueda comprobar que
           sigue vigente, para limitar cada clave al número de Macs contratado, para atenderte si
-          hay un problema y para cumplir nuestras obligaciones contables y fiscales.
+          hay un problema y para cumplir nuestras obligaciones contables y fiscales. El último día
+          de comprobación y la campaña los usamos para saber cuántos Macs siguen usando echo y de
+          dónde llegan las compras.
         </p>
         <p>
           <strong>Con qué base legal.</strong> La ejecución del contrato que tenemos contigo
           (art. 6.1.b RGPD). La constancia de tu aceptación de las condiciones y la facturación se
-          apoyan además en el cumplimiento de obligaciones legales (art. 6.1.c RGPD).
+          apoyan además en el cumplimiento de obligaciones legales (art. 6.1.c RGPD). Contar
+          cuántos Macs siguen usando echo y de dónde llegan las compras se basa en nuestro interés
+          legítimo en saber si el producto funciona (art. 6.1.f RGPD).
         </p>
         <p>
           <strong>Cuánto lo guardamos.</strong> Mientras tengas la suscripción y, después, durante
@@ -99,11 +105,19 @@ const actualizado = '29 de diciembre de 2026'
           art. 32 de la LOPDGDD.
         </p>
         <p>
-          <strong>Si solo pruebas echo y no compras.</strong> Guardamos únicamente el identificador
-          de ese Mac y la fecha en que empezó la prueba, para que los 14 días no se puedan reiniciar
-          reinstalando. Base: nuestro interés legítimo en que la prueba gratuita funcione como se
-          anuncia (art. 6.1.f RGPD); el dato no permite identificarte por sí solo y no se usa para
-          nada más.
+          <strong>Si solo pruebas echo y no compras.</strong> Guardamos el identificador de ese Mac
+          y la fecha en que empezó la prueba, para que los 14 días no se puedan reiniciar
+          reinstalando, y el último día en que echo comprobó la prueba, para saber cuántos Macs
+          siguen usándolo. Base: nuestro interés legítimo en que la prueba gratuita funcione como se
+          anuncia y en saber si echo se usa (art. 6.1.f RGPD); estos datos no permiten identificarte
+          por sí solos y no se usan para nada más.
+        </p>
+        <p>
+          <strong>Qué queda de cada comprobación.</strong> echo comprueba tu licencia o tu prueba en
+          nuestro servidor al arrancar y cada seis horas mientras está abierto. Guardamos el día,
+          nunca la hora, y cada comprobación sustituye a la anterior: no queda un historial de los
+          días que usas echo. Esto no depende de las métricas de uso que explicamos más abajo; ocurre
+          también si las rechazas.
         </p>
         <p>
           <strong>Si usas el programa de invitaciones.</strong> Cuando alguien se suscribe con tu
@@ -136,6 +150,14 @@ const actualizado = '29 de diciembre de 2026'
           seleccionado, para que la IA redacte lo que pides.
         </p>
         <p>
+          <strong>Junto con el texto, la IA recibe el nombre de la aplicación en la que escribes, tu
+          vocabulario y tus instrucciones.</strong> Le sirven para dar el formato adecuado y escribir
+          bien los nombres. Si estás en un navegador, recibe también el nombre de la web o su
+          dominio, pero nunca la dirección completa ni el título de la página. Las instrucciones son
+          las que hayas escrito en Ajustes: las generales y las de esa aplicación. Nada de esto pasa
+          por nosotros.
+        </p>
+        <p>
           <strong>echo comprueba si hay versiones nuevas.</strong> Para eso pide cada pocas horas un
           archivo alojado en esta misma web, lo que le da a nuestro proveedor de alojamiento tu
           dirección IP y la versión que tienes instalada. A nosotros no nos llega esa información, y
@@ -152,15 +174,18 @@ const actualizado = '29 de diciembre de 2026'
         <p>
           <strong>Te lo preguntamos al configurar echo, con dos botones y nada marcado de
           antemano.</strong> Si dices que no, o si no contestas, no se crea ningún identificador y
-          no se envía nada: no apareces en ningún registro nuestro. Puedes cambiar de opinión
-          cuando quieras en Ajustes › Mostrar ajustes avanzados › Enviar métricas de uso.
+          no se envía ninguna métrica. Puedes cambiar de opinión cuando quieras en Ajustes › Mostrar
+          ajustes avanzados › Enviar métricas de uso.
         </p>
         <p>
           <strong>Qué contamos si aceptas.</strong> Qué pasos de la configuración has superado y en
-          cuál te has quedado, si has llegado a tu primer dictado, y <strong>cuántos</strong>
-          dictados, pulidos y errores haces al día. También la versión de echo, la versión de macOS,
-          qué motor de reconocimiento usas y con qué cuenta pules. Se envía una vez al arrancar y
-          una vez por hora, en bloque.
+          cuál te has quedado, si has llegado a tu primer dictado y cuánto tardaste desde que abriste
+          echo por primera vez (por tramos, como «de 5 a 15 minutos»), si llegaste a cinco dictados
+          en las primeras 24 horas y <strong>cuántos</strong> dictados, pulidos y errores haces al
+          día. Si abres la compra y con qué plan, y si abres el apartado para invitar a un amigo o
+          copias tu enlace, pero no a quién se lo mandas. También la versión de echo, la versión de
+          macOS, qué motor de reconocimiento usas y con qué cuenta pules. Se envía una vez al
+          arrancar y una vez por hora, en bloque.
         </p>
         <p>
           <strong>Qué no contamos, nunca.</strong> Lo que dictas, el audio, en qué aplicación pegas
