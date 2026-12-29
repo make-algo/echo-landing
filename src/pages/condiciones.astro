@@ -20,7 +20,7 @@ import { url } from '../lib/site'
  * Al cambiar el texto hay que subir CONDICIONES_VERSION en server/src/index.js,
  * o no se sabrá qué versión aceptó cada cliente.
  */
-const actualizado = '24 de septiembre de 2026'
+const actualizado = '29 de diciembre de 2026'
 ---
 
 <Base
@@ -89,7 +89,12 @@ const actualizado = '24 de septiembre de 2026'
             suscribes, tu correo. Los detalles están en la
             <a href={url('/privacidad')}>política de privacidad</a>.
           </li>
-          <li>Si prefieres que no salga nada, desactiva el pulido en Ajustes.</li>
+          <li>
+            Si prefieres que no salga ningún texto, pon «Usar la IA» en «Nunca (pegar en bruto)» en
+            Ajustes. Desactivar solo el pulido no basta: un dictado que empieza por «echo, …» se
+            envía igualmente, junto con el texto que tengas seleccionado, para que la IA redacte lo
+            que pides.
+          </li>
         </ul>
 
         <h2>4. La prueba de 14 días</h2>
@@ -115,9 +120,9 @@ const actualizado = '24 de septiembre de 2026'
           </li>
           <li>
             <strong>Puedes cambiar de modalidad cuando quieras</strong> —de mensual a anual o al
-            revés— desde Ajustes › Licencia, que te lleva al portal de Stripe. El cambio se
-            aplica con prorrateo: la parte del periodo que ya has pagado y no has consumido se
-            descuenta del precio nuevo.
+            revés— desde «Licencia…», en el menú de echo: «Gestionar la suscripción» te lleva al
+            portal de Stripe. El cambio se aplica con prorrateo: la parte del periodo que ya has
+            pagado y no has consumido se descuenta del precio nuevo.
           </li>
           <li>
             <strong>Puedes cancelar cuando quieras</strong>, sin dar explicaciones, desde el mismo
@@ -158,7 +163,8 @@ const actualizado = '24 de septiembre de 2026'
         <h2>7. Programa de invitaciones</h2>
         <p>
           Si tienes una suscripción de echo activa contratada a través de Stripe, puedes invitar
-          a otras personas con un código propio, que se crea desde Ajustes › Invita a un amigo.
+          a otras personas con un código propio, que se crea en «Licencia…», en el menú de echo,
+          dentro de «Invita a un amigo».
         </p>
         <ul>
           <li>
@@ -223,8 +229,11 @@ const actualizado = '24 de septiembre de 2026'
         <h2>9. Software de terceros y marcas</h2>
         <p>
           echo incorpora <strong>FluidAudio</strong>, con licencia Apache 2.0, y utiliza el modelo
-          de reconocimiento <strong>Parakeet TDT 0.6b v3 de NVIDIA</strong>, con licencia
-          CC-BY-4.0. El texto de ambas licencias está en Ajustes › Acerca de › Licencias.
+          de reconocimiento <strong>Parakeet Ultra de Moondream</strong>, un post-entrenamiento de
+          Parakeet TDT 0.6b v3 de NVIDIA, los dos con licencia CC-BY-4.0. Si eliges el motor de
+          Cohere, utiliza en su lugar <strong>Cohere Transcribe 2 Nano</strong>, con licencia
+          Apache 2.0. Las licencias se abren desde el menú de echo, en «Acerca de echo», con «Ver
+          licencias completas».
         </p>
         <p>
           Las aplicaciones de línea de comandos de Claude Code y de Codex son de Anthropic y de
@@ -282,9 +291,10 @@ const actualizado = '24 de septiembre de 2026'
             donde acabe.
           </li>
           <li>
-            echo <strong>no es adecuado para información sujeta a secreto profesional si usas el
-            pulido</strong>, porque el texto sale hacia Anthropic o OpenAI. Para esos casos,
-            desactiva el pulido.
+            echo <strong>no es adecuado para información sujeta a secreto profesional si usas la
+            IA</strong>, sea el pulido o un dictado que empieza por «echo, …», porque el texto sale
+            hacia Anthropic u OpenAI. Para esos casos, pon «Usar la IA» en «Nunca (pegar en bruto)»
+            en Ajustes.
           </li>
         </ul>
 
